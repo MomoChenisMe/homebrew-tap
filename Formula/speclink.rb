@@ -2,26 +2,26 @@
 class Speclink < Formula
   desc "Spec-Driven Development engine and toolkit"
   homepage "https://github.com/MomoChenisMe/speclink"
-  version "0.22.0"
+  version "0.23.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://registry.npmjs.org/@speclink/cli-darwin-arm64/-/cli-darwin-arm64-0.22.0.tgz"
-      sha256 "d83394cd2c04f3eb99f080e7108fe4d739ca19a60106b4f04b4b476ad96a8855"
+      url "https://registry.npmjs.org/@speclink/cli-darwin-arm64/-/cli-darwin-arm64-0.23.0.tgz"
+      sha256 "8ad27ad63b27246fafadb2d3fc791381f137c06caea97c637202273c2346bc71"
     else
-      url "https://registry.npmjs.org/@speclink/cli-darwin-x64/-/cli-darwin-x64-0.22.0.tgz"
-      sha256 "8ea66e76ac14c92ca6e6151383f27e69d20405d23ca3288645deea6f46f6e8c3"
+      url "https://registry.npmjs.org/@speclink/cli-darwin-x64/-/cli-darwin-x64-0.23.0.tgz"
+      sha256 "de07c4cc17304921d431fd882cb96e2c1c48b0c2e3e91c56ab654e350801f77c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://registry.npmjs.org/@speclink/cli-linux-arm64/-/cli-linux-arm64-0.22.0.tgz"
-      sha256 "a0825b0a4b0f492a13604a67015850fd1b219e2afd8c009dc414e2f3f6550b43"
+      url "https://registry.npmjs.org/@speclink/cli-linux-arm64/-/cli-linux-arm64-0.23.0.tgz"
+      sha256 "366d07120c9476b9eb86d8392f325d9f55ba7d94f5bec293262b2b58c1485d6a"
     else
-      url "https://registry.npmjs.org/@speclink/cli-linux-x64/-/cli-linux-x64-0.22.0.tgz"
-      sha256 "c5823a456b858f31eda66de4039b5834e036e8e9b01a9a58624055c3d8fb6bab"
+      url "https://registry.npmjs.org/@speclink/cli-linux-x64/-/cli-linux-x64-0.23.0.tgz"
+      sha256 "f3bc41bf4ca0550abe3eccbeaba6b002efbde24aed03ad60af6037c2659ea089"
     end
   end
 
@@ -30,6 +30,6 @@ class Speclink < Formula
   end
 
   test do
-    assert_match "0.22.0", shell_output("#{bin}/speclink --version")
+    assert_match "0.23.0", shell_output("#{bin}/speclink --version")
   end
 end
